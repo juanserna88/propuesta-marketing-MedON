@@ -280,8 +280,8 @@ input[type=range]{width:100%;accent-color:#7fd3a4;margin:0}
       <button data-ir="2" title="El dolor" aria-label="Sesión 2: El dolor">02</button>
       <button data-ir="3" title="La transformación" aria-label="Sesión 3: La transformación">03</button>
       <button data-ir="4" title="El corazón de MedON" aria-label="Sesión 4: El corazón de MedON">04</button>
-      <button data-ir="5" title="Lo que buscamos" aria-label="Sesión 5: Lo que buscamos">05</button>
-      <button data-ir="6" title="Modelo de suscripción" aria-label="Sesión 6: Modelo de suscripción">06</button>
+      <button data-ir="5" title="Modelo de suscripción" aria-label="Sesión 5: Modelo de suscripción">05</button>
+      <button data-ir="6" title="Lo que buscamos" aria-label="Sesión 6: Lo que buscamos">06</button>
       <button data-ir="7" title="Nuestra visión" aria-label="Sesión 7: Nuestra visión">07</button><button data-ir="8" title="Acceso al producto" aria-label="Sesión 8: Acceso al producto">08</button>
     </nav>
   </header>
@@ -298,8 +298,8 @@ input[type=range]{width:100%;accent-color:#7fd3a4;margin:0}
         <div class="act"><b>SESIÓN 02</b><span>El dolor</span></div>
         <div class="act"><b>SESIÓN 03</b><span>La transformación con MedON</span></div>
         <div class="act"><b>SESIÓN 04</b><span>El corazón de MedON Clinic</span></div>
-        <div class="act"><b>SESIÓN 05</b><span>Lo que buscamos</span></div>
-        <div class="act"><b>SESIÓN 06</b><span>Modelo de suscripción</span></div>
+        <div class="act"><b>SESIÓN 05</b><span>Modelo de suscripción</span></div>
+        <div class="act"><b>SESIÓN 06</b><span>Lo que buscamos</span></div>
         <div class="act"><b>SESIÓN 07</b><span>Nuestra visión</span></div>
       </div>
     </section>
@@ -3290,10 +3290,38 @@ if(&#x27;IntersectionObserver&#x27; in window){let started=false;new Intersectio
 &lt;/script&gt;&lt;script&gt;document.querySelectorAll(&#x27;.mtabs button&#x27;).forEach(function(b){b.addEventListener(&#x27;click&#x27;,function(){document.querySelectorAll(&#x27;.mtabs button&#x27;).forEach(function(x){x.classList.toggle(&#x27;on&#x27;,x===b);});[&#x27;sim&#x27;,&#x27;simcl&#x27;].forEach(function(id){var e=document.getElementById(id);e.classList.toggle(&#x27;oculto&#x27;,id!==b.dataset.t);});window.dispatchEvent(new Event(&#x27;resize&#x27;));});});&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div>
       </div>
     </section>
-    <!-- Sesión 5: lo que buscamos -->
+    <!-- Sesión 5: modelo de suscripción -->
+    <section class="slide gen s6" data-pasos="3" data-hash="suscripcion">
+      <div class="cab">
+        <span class="kick">SESIÓN 05 · MODELO DE SUSCRIPCIÓN</span>
+        <h2>Dos formas de suscribirse</h2>
+        <p>Un acceso completo a MedON, con pago mensual o anual.</p>
+      </div>
+      <div class="planes">
+        <article class="paso plan" data-paso="1">
+          <span class="vacio">PLAN MENSUAL</span>
+          <div class="lleno">
+            <small>PLAN MENSUAL</small>
+            <div class="precio"><span>USD</span><b data-cuenta="19.90">19,90</b><em>/ mes</em></div>
+            <p>Se renueva cada mes. Ideal para empezar y probar la plataforma.</p>
+          </div>
+        </article>
+        <article class="paso plan anual" data-paso="2">
+          <span class="vacio">PLAN ANUAL</span>
+          <div class="lleno">
+            <div class="cinta">AHORRA 30%</div>
+            <small>PLAN ANUAL</small>
+            <div class="precio"><span>USD</span><b data-cuenta="167.16">167,16</b><em>/ año</em></div>
+            <p>Equivale a <strong>USD 13,93 al mes</strong>. Ahorra USD 71,64 frente a pagar 12 meses del plan mensual.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sesión 6: lo que buscamos -->
     <section class="slide gen s5" data-pasos="5" data-hash="lo-que-buscamos">
       <div class="cab">
-        <span class="kick">SESIÓN 05 · LO QUE BUSCAMOS</span>
+        <span class="kick">SESIÓN 06 · LO QUE BUSCAMOS</span>
         <h2>Un equipo que lance MedON con nosotros</h2>
         <p>Somos médicos y conocemos de primera mano lo difícil que es estudiar medicina y mantenerse actualizado. Buscamos un equipo que comunique el valor de MedON, llegue a quienes más pueden aprovecharlo y convierta ese interés en suscripciones.</p>
       </div>
@@ -3339,34 +3367,6 @@ if(&#x27;IntersectionObserver&#x27; in window){let started=false;new Intersectio
       <div class="union paso" data-paso="4">
         <b>Posicionar la marca desde el primer día y crecer en Latinoamérica.</b>
         <p>Ese es el lanzamiento que queremos construir con ustedes.</p>
-      </div>
-    </section>
-
-    <!-- Sesión 6: modelo de suscripción -->
-    <section class="slide gen s6" data-pasos="3" data-hash="suscripcion">
-      <div class="cab">
-        <span class="kick">SESIÓN 06 · MODELO DE SUSCRIPCIÓN</span>
-        <h2>Dos formas de suscribirse</h2>
-        <p>Un acceso completo a MedON, con pago mensual o anual.</p>
-      </div>
-      <div class="planes">
-        <article class="paso plan" data-paso="1">
-          <span class="vacio">PLAN MENSUAL</span>
-          <div class="lleno">
-            <small>PLAN MENSUAL</small>
-            <div class="precio"><span>USD</span><b data-cuenta="19.90">19,90</b><em>/ mes</em></div>
-            <p>Se renueva cada mes. Ideal para empezar y probar la plataforma.</p>
-          </div>
-        </article>
-        <article class="paso plan anual" data-paso="2">
-          <span class="vacio">PLAN ANUAL</span>
-          <div class="lleno">
-            <div class="cinta">AHORRA 30%</div>
-            <small>PLAN ANUAL</small>
-            <div class="precio"><span>USD</span><b data-cuenta="167.16">167,16</b><em>/ año</em></div>
-            <p>Equivale a <strong>USD 13,93 al mes</strong>. Ahorra USD 71,64 frente a pagar 12 meses del plan mensual.</p>
-          </div>
-        </article>
       </div>
     </section>
 
