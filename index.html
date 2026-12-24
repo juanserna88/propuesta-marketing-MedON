@@ -244,6 +244,22 @@ input[type=range]{width:100%;accent-color:#7fd3a4;margin:0}
 .slide.on.anim>*{animation:sube .7s cubic-bezier(.2,.8,.2,1) both}
 .slide.on.anim>*:nth-child(2){animation-delay:.1s}.slide.on.anim>*:nth-child(3){animation-delay:.2s}.slide.on.anim>*:nth-child(4){animation-delay:.3s}.slide.on.anim>*:nth-child(5){animation-delay:.4s}
 
+/* Público objetivo y dolores (brief para marketing) */
+.fila ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.fila li{position:relative;padding-left:16px;font-size:15px;line-height:1.4;color:var(--soft)}
+.fila li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:2px;background:var(--c)}
+.fila.nec p{color:var(--ink);font-weight:600}
+.perfil .lleno{flex:1}.perfil .fila.msg{margin-top:auto}
+.perfil.entra .fila:nth-of-type(4){animation-delay:.8s}.perfil.entra .fila:nth-of-type(5){animation-delay:.95s}
+.paso.dolor .lleno{flex:1}
+.necd{margin-top:auto;border-radius:12px;padding:10px 12px;background:color-mix(in srgb,var(--c1) 14%,transparent);border:1px solid color-mix(in srgb,var(--c1) 35%,transparent);display:flex;flex-direction:column;gap:3px}
+.necd span{font:600 10.5px var(--mono);letter-spacing:.12em;color:var(--c1)}
+.necd p{color:var(--ink);font-weight:600}
+.islas{height:130px}
+.islas span{position:absolute;left:var(--x);top:var(--y);font:600 11.5px var(--mono);color:var(--soft);background:rgba(255,201,120,.1);border:1px dashed rgba(255,201,120,.55);border-radius:9px;padding:5px 9px;white-space:nowrap;animation:flota 3.6s var(--d) ease-in-out infinite}
+@media (min-width:821px) and (max-width:1100px){.islas span{font-size:10px;padding:4px 6px}}
+.alcance{margin:0;font-size:12.5px;line-height:1.45;color:var(--mute)}
+
 @media (max-width:820px){
   .perfiles{grid-template-columns:1fr}
   .perfil:not(.vis){min-height:64px}
@@ -275,7 +291,7 @@ input[type=range]{width:100%;accent-color:#7fd3a4;margin:0}
     <section class="slide portada" data-pasos="1" data-hash="portada">
       <span class="kick">PRESENTACIÓN MEDON CLINIC · MEDICINA INTERACTIVA</span>
       <h1>¿Qué queremos del <em>equipo de marketing</em>?</h1>
-      <p>A quién le hablamos, qué le duele y cómo MedON transforma su forma de estudiar con medicina que se ve en movimiento.</p>
+      <p>MedON es una plataforma de educación médica que reúne fisiopatología dinámica, simulaciones web, casos clínicos, calculadoras y contenidos médicos interactivos. Aquí contamos a quién le hablamos, qué le duele y cómo cambia su forma de estudiar.</p>
       <span class="chip"><i></i>7 sesiones listas para presentar</span>
       <div class="indice">
         <div class="act"><b>SESIÓN 01</b><span>Cliente ideal</span></div>
@@ -293,37 +309,40 @@ input[type=range]{width:100%;accent-color:#7fd3a4;margin:0}
       <div class="cab">
         <span class="kick">SESIÓN 01 · CLIENTE IDEAL</span>
         <h2>¿A quién le hablamos?</h2>
-        <p>Tres perfiles, una misma necesidad: entender la medicina más rápido y recordarla cuando importa.</p>
+        <p>Tres perfiles con necesidades diferenciadas y un mismo interés: comprender y aplicar el conocimiento médico.</p>
       </div>
       <div class="perfiles">
         <article class="perfil">
           <span class="vacio">PERFIL 1</span>
           <div class="lleno">
-            <div class="top"><div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v8a6 6 0 0 0 12 0V4"/><path d="M14 18v3a6 6 0 0 0 12 0v-3"/><circle cx="26" cy="15" r="3"/></svg></div>
-              <div><small>PERFIL 1</small><b>Médicos</b></div></div>
-            <div class="fila"><span>QUÉ BUSCA</span><p>Decidir rápido en consulta, urgencias y hospitalización con guías, escalas y dosis a la mano.</p></div>
-            <div class="fila"><span>QUÉ LE DUELE</span><p>Poco tiempo y guías clínicas extensas que cambian cada año.</p></div>
-            <div class="fila msg"><span>MENSAJE</span><p>La guía que necesitas, clara y lista en segundos.</p></div>
+            <div class="top"><div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l13-6 13 6-13 6z"/><path d="M8 13.5V20c0 2 3.6 4 8 4s8-2 8-4v-6.5"/><path d="M29 11v8"/></svg></div>
+              <div><small>PÚBLICO PRINCIPAL</small><b>Estudiantes de medicina</b></div></div>
+            <div class="fila"><span>QUIÉNES SON</span><p>Etapas básicas, preclínicas y clínicas, incluidos los internos.</p></div>
+            <div class="fila"><span>QUÉ LES DUELE</span><ul><li>Dificultad para comprender conceptos complejos y retenerlos.</li><li>Memorización sin conexión entre ciencias básicas y práctica clínica.</li><li>Demasiados recursos dispersos para clases, parciales y rotaciones.</li></ul></div>
+            <div class="fila nec"><span>QUÉ NECESITAN</span><p>Aprender de forma visual, ordenada e integrada.</p></div>
+            <div class="fila msg"><span>MENSAJE</span><p>Lo que en los libros era solo texto, aquí cobra vida.</p></div>
           </div>
         </article>
         <article class="perfil">
           <span class="vacio">PERFIL 2</span>
           <div class="lleno">
-            <div class="top"><div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l13-6 13 6-13 6z"/><path d="M8 13.5V20c0 2 3.6 4 8 4s8-2 8-4v-6.5"/><path d="M29 11v8"/></svg></div>
-              <div><small>PERFIL 2</small><b>Estudiantes de medicina</b></div></div>
-            <div class="fila"><span>QUÉ BUSCA</span><p>Entender la fisiopatología y la semiología, no solo memorizarlas, y estudiar con orden.</p></div>
-            <div class="fila"><span>QUÉ LE DUELE</span><p>Libros de mil páginas, apuntes sueltos y videos sin un hilo claro.</p></div>
-            <div class="fila msg"><span>MENSAJE</span><p>Lo que en los libros era solo texto, aquí cobra vida.</p></div>
+            <div class="top"><div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="7"/><circle cx="16" cy="16" r="2" fill="currentColor"/><path d="M16 2v4M30 16h-4"/></svg></div>
+              <div><small>PÚBLICO DE ALTO INTERÉS</small><b>Médicos aspirantes a residencia</b></div></div>
+            <div class="fila"><span>QUIÉNES SON</span><p>Médicos generales o recién graduados que preparan su ingreso a una especialidad.</p></div>
+            <div class="fila"><span>QUÉ LES DUELE</span><ul><li>Incertidumbre sobre qué estudiar, en qué orden y con qué profundidad.</li><li>Poco tiempo para repasar muchas áreas y reconocer vacíos de conocimiento.</li><li>Dificultad para conectar las preguntas de examen con el razonamiento clínico.</li></ul></div>
+            <div class="fila nec"><span>QUÉ NECESITAN</span><p>Una preparación estructurada, progresiva y orientada a sus objetivos.</p></div>
+            <div class="fila msg"><span>MENSAJE</span><p>Repasa más, recuerda mejor y llega preparado.</p></div>
           </div>
         </article>
         <article class="perfil">
           <span class="vacio">PERFIL 3</span>
           <div class="lleno">
-            <div class="top"><div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="7"/><circle cx="16" cy="16" r="2" fill="currentColor"/><path d="M16 2v4M30 16h-4"/></svg></div>
-              <div><small>PERFIL 3</small><b>Médicos que se preparan para la residencia</b></div></div>
-            <div class="fila"><span>QUÉ BUSCA</span><p>Repasar muchos temas en poco tiempo, con estudio guiado y progreso que se pueda medir.</p></div>
-            <div class="fila"><span>QUÉ LE DUELE</span><p>Un volumen enorme de temas, presión del examen y olvido de lo ya estudiado.</p></div>
-            <div class="fila msg"><span>MENSAJE</span><p>Repasa más, recuerda mejor y llega preparado.</p></div>
+            <div class="top"><div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v8a6 6 0 0 0 12 0V4"/><path d="M14 18v3a6 6 0 0 0 12 0v-3"/><circle cx="26" cy="15" r="3"/></svg></div>
+              <div><small>PÚBLICO COMPLEMENTARIO</small><b>Médicos en ejercicio</b></div></div>
+            <div class="fila"><span>QUIÉNES SON</span><p>Médicos generales y otros profesionales médicos que buscan actualización y consulta.</p></div>
+            <div class="fila"><span>QUÉ LES DUELE</span><ul><li>Información clínica dispersa entre guías, artículos y calculadoras.</li><li>Tiempo limitado para revisar temas con profundidad durante la práctica.</li><li>Necesidad de integrar fundamentos, criterios diagnósticos y abordajes clínicos.</li></ul></div>
+            <div class="fila nec"><span>QUÉ NECESITAN</span><p>Consultar y actualizar conocimientos de forma organizada.</p></div>
+            <div class="fila msg"><span>MENSAJE</span><p>La guía que necesitas, clara y lista en segundos.</p></div>
           </div>
         </article>
       </div>
@@ -338,36 +357,11 @@ input[type=range]{width:100%;accent-color:#7fd3a4;margin:0}
       <div class="cab">
         <span class="kick">SESIÓN 02 · EL DOLOR</span>
         <h2>Estudiar medicina hoy cuesta más de lo que debería</h2>
-        <p>Mucha información, guías que cambian y una fisiopatología que el estudiante tiene que imaginar.</p>
+        <p>Tres dolores fundamentales y una necesidad transversal.</p>
       </div>
       <div class="rejilla r3">
         <article class="paso dolor" data-paso="1">
           <span class="vacio">DOLOR 1</span>
-          <div class="lleno">
-            <div class="viz nube" aria-hidden="true">
-              <span style="--x:4%;--y:10%;--d:0s">Libros</span><span style="--x:52%;--y:4%;--d:.4s">Apuntes</span>
-              <span style="--x:28%;--y:40%;--d:.8s">Videos</span><span style="--x:62%;--y:46%;--d:.2s">Artículos</span>
-              <span style="--x:6%;--y:72%;--d:.6s">Guías</span><span style="--x:44%;--y:76%;--d:1s">Diapositivas</span>
-            </div>
-            <b class="tit">Demasiada información</b>
-            <p>Estudiar medicina obliga a organizar y conectar una cantidad enorme de contenido disperso.</p>
-          </div>
-        </article>
-        <article class="paso dolor" data-paso="2">
-          <span class="vacio">DOLOR 2</span>
-          <div class="lleno">
-            <div class="viz docs" aria-hidden="true">
-              <div class="hoja"><i></i><i></i><i></i><i></i><i></i></div>
-              <div class="hoja"><i></i><i></i><i></i><i></i><i></i></div>
-              <div class="hoja"><i></i><i></i><i></i><i></i><i></i></div>
-              <span class="sello">NUEVA VERSIÓN</span>
-            </div>
-            <b class="tit">Guías extensas que cambian</b>
-            <p>Las guías de práctica clínica se actualizan con frecuencia y son largas: encontrar lo esencial toma tiempo.</p>
-          </div>
-        </article>
-        <article class="paso dolor" data-paso="3">
-          <span class="vacio">DOLOR 3</span>
           <div class="lleno">
             <div class="viz estatico" aria-hidden="true">
               <svg viewBox="0 0 260 110" fill="none">
@@ -383,15 +377,43 @@ input[type=range]{width:100%;accent-color:#7fd3a4;margin:0}
               </svg>
               <span class="tag">IMAGEN ESTÁTICA</span>
             </div>
-            <b class="tit">Fisiopatología que hay que imaginar</b>
-            <p>Se estudia con textos e imágenes fijas. El estudiante debe imaginar cómo avanza la enfermedad, qué pasa si cambia una variable y cómo eso explica los síntomas.</p>
+            <b class="tit">Aprendizaje estático</b>
+            <p>El contenido llega en textos extensos, diapositivas e imágenes fijas. Cuesta visualizar los procesos fisiopatológicos, las relaciones causales y los cambios en el tiempo.</p>
+            <div class="necd"><span>NECESIDAD</span><p>Ver y comprender los mecanismos en movimiento.</p></div>
+          </div>
+        </article>
+        <article class="paso dolor" data-paso="2">
+          <span class="vacio">DOLOR 2</span>
+          <div class="lleno">
+            <div class="viz islas" aria-hidden="true">
+              <span style="--x:5%;--y:12%;--d:0s">Ciencias básicas</span><span style="--x:60%;--y:9%;--d:.5s">Semiología</span>
+              <span style="--x:30%;--y:41%;--d:.9s">Fisiopatología</span>
+              <span style="--x:5%;--y:71%;--d:.3s">Diagnóstico</span><span style="--x:58%;--y:71%;--d:.7s">Tratamiento</span>
+            </div>
+            <b class="tit">Conocimiento fragmentado</b>
+            <p>Ciencias básicas, semiología, fisiopatología, diagnóstico y tratamiento se estudian como contenidos aislados. Es difícil conectar lo aprendido con el caso clínico.</p>
+            <div class="necd"><span>NECESIDAD</span><p>Conectar los mecanismos con las manifestaciones clínicas.</p></div>
+          </div>
+        </article>
+        <article class="paso dolor" data-paso="3">
+          <span class="vacio">DOLOR 3</span>
+          <div class="lleno">
+            <div class="viz nube" aria-hidden="true">
+              <span style="--x:4%;--y:10%;--d:0s">Libros</span><span style="--x:52%;--y:4%;--d:.4s">Apuntes</span>
+              <span style="--x:28%;--y:40%;--d:.8s">Videos</span><span style="--x:62%;--y:46%;--d:.2s">Artículos</span>
+              <span style="--x:6%;--y:72%;--d:.6s">Guías</span><span style="--x:44%;--y:76%;--d:1s">Diapositivas</span>
+            </div>
+            <b class="tit">Saturación de información</b>
+            <p>Hay una gran cantidad de artículos, guías, videos y apuntes dispersos. Es difícil elegir qué estudiar, organizar prioridades y distinguir lo relevante.</p>
+            <div class="necd"><span>NECESIDAD</span><p>Disponer de contenidos estructurados y fundamentados.</p></div>
           </div>
         </article>
       </div>
       <div class="union paso" data-paso="4">
-        <b>El resultado: muchas horas de estudio y conceptos difíciles de conectar con el paciente.</b>
+        <b>La necesidad de todos: comprender la medicina de forma integrada, visual, aplicable y organizada.</b>
         <p>Ahí es donde entra MedON.</p>
       </div>
+      <p class="alcance">Definición cualitativa inicial, basada en los problemas identificados por el equipo fundador. No es un estudio de mercado validado.</p>
     </section>
 
     <!-- Sesión 3: la transformación -->
@@ -3374,43 +3396,26 @@ if(&#x27;IntersectionObserver&#x27; in window){let started=false;new Intersectio
       </div>
     </section>
     <!-- Sesión 8: acceso de cortesía -->
-    <section class="slide gen s8" data-pasos="4" data-hash="acceso">
+    <section class="slide gen s8" data-pasos="3" data-hash="acceso">
       <div class="cab">
         <span class="kick">SESIÓN 08 · ACCESO AL PRODUCTO</span>
-        <h2>Cuentas de cortesía para el equipo</h2>
-        <p>Dos accesos permanentes, sin pasar por la pasarela de pago y sin fecha de vencimiento. Entra, recorre las guías y conoce lo que vas a comunicar.</p>
+        <h2>Cuenta de cortesía para el equipo</h2>
+        <p>Un acceso permanente, sin pasar por la pasarela de pago y sin fecha de vencimiento. Entra, recorre las guías y conoce lo que vas a comunicar.</p>
       </div>
-      <div class="planes">
+      <div class="planes" style="grid-template-columns:minmax(0,420px)">
         <article class="paso plan" data-paso="1">
           <span class="vacio">EQUIPO DE MARKETING</span>
           <div class="lleno">
             <small>EQUIPO DE MARKETING</small>
-            <div style="font:600 15px var(--mono);line-height:1.9;word-break:break-all">
-              marketing@medonclinic.net<br>
-              <span style="color:var(--mint)">marketingmedon12345</span>
-            </div>
-            <p>Acceso completo a las 91 herramientas, igual que una suscripción anual.</p>
-          </div>
-        </article>
-        <article class="paso plan" data-paso="2">
-          <span class="vacio">EQUIPO DE INGENIERÍA</span>
-          <div class="lleno">
-            <small>EQUIPO DE INGENIERÍA</small>
-            <div style="font:600 15px var(--mono);line-height:1.9;word-break:break-all">
-              ingenieria@medonclinic.net<br>
-              <span style="color:var(--mint)">ingeniero12345</span>
-            </div>
-            <p>Mismo acceso, para pruebas técnicas y revisión de las herramientas.</p>
+            <b class="tit">El correo y la contraseña llegan por separado</b>
+            <p>Acceso completo a las herramientas, igual que una suscripción anual.</p>
           </div>
         </article>
       </div>
-      <div class="paso" data-paso="3" style="margin-top:clamp(14px,2vw,22px);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 18px;border:0;padding:clamp(14px,2vw,20px) clamp(16px,2.4vw,26px);border-radius:22px;background:linear-gradient(100deg,#2e9e62,#1f7f4e)">
+      <div class="paso" data-paso="2" style="margin-top:clamp(14px,2vw,22px);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 18px;border:0;padding:clamp(14px,2vw,20px) clamp(16px,2.4vw,26px);border-radius:22px;background:linear-gradient(100deg,#2e9e62,#1f7f4e)">
         <span class="kick" style="color:#fff3c4">CÓMO ENTRAR</span>
         <span style="font:600 clamp(16px,2vw,21px)/1.3 inherit;color:#fff">medonclinic.net &rarr; Iniciar sesión &rarr; correo y contraseña</span>
       </div>
-      <p class="paso" data-paso="3" style="margin:12px 0 0;text-align:center;font-size:14px;color:var(--mute);border:0;background:none">
-        Cuentas internas del equipo: no las publiques, no las compartas fuera y no las uses en ejemplos ni capturas.
-      </p>
     </section>
   </main>
 
